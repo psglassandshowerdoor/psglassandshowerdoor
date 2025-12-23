@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="ztVNKANTwcqbY_COAJx-hxa277-NfdfxZ272zSKob4k" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puget Sound Glass &amp; Shower Door | Mobile Glass Services</title>
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: #101b33;
+      --card2: #0f1a30;
+      --text: #eaf0ff;
+      --muted: #b8c6ee;
+      --line: rgba(255,255,255,0.10);
+      --accent: #7dd3fc;
+      --accent2: #a78bfa;
+      --btn: #22c55e;
+      --btn2: #16a34a;
+      --shadow: 0 18px 40px rgba(0,0,0,0.45);
+      --radius: 18px;
+    }
+    *{ box-sizing: border-box; }
+    body{
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(1200px 700px at 10% 10%, rgba(125,211,252,0.20), rgba(0,0,0,0)),
+                  radial-gradient(900px 600px at 90% 20%, rgba(167,139,250,0.18), rgba(0,0,0,0)),
+                  radial-gradient(900px 600px at 40% 95%, rgba(34,197,94,0.12), rgba(0,0,0,0)),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a{ color: var(--accent); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+    .wrap{ max-width: 1100px; margin: 0 auto; padding: 22px; }
+
+    header{
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11,18,32,0.72);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 22px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .brand{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      color: var(--text);
+    }
+    .dot{
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 4px rgba(125,211,252,0.12);
+    }
+    .navlinks{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: flex-end;
+      font-size: 14px;
+    }
+    .navlinks a{
+      color: var(--muted);
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+    }
+    .navlinks a:hover{
+      color: var(--text);
+      border-color: var(--line);
+      background: rgba(255,255,255,0.04);
+      text-decoration: none;
+    }
+
+    .hero{
+      padding: 44px 0 18px 0;
+    }
+    .heroCard{
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(120deg, rgba(125,211,252,0.20), rgba(167,139,250,0.16), rgba(34,197,94,0.10)),
+        radial-gradient(900px 520px at 20% 20%, rgba(255,255,255,0.10), rgba(0,0,0,0)),
+        rgba(16,27,51,0.75);
+    }
+    .heroInner{
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 22px;
+      padding: 30px;
+    }
+    .kicker{
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(234,240,255,0.85);
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      border-radius: 999px;
+    }
+    h1{
+      margin: 12px 0 10px 0;
+      font-size: 34px;
+      line-height: 1.15;
+    }
+    .sub{
+      margin: 0;
+      color: var(--muted);
+      max-width: 62ch;
+    }
+    .heroBadges{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .badge{
+      font-size: 13px;
+      color: rgba(234,240,255,0.90);
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(0,0,0,0.12);
+    }
+    .ctaBox{
+      background: rgba(0,0,0,0.18);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      height: fit-content;
+    }
+    .ctaBox h3{
+      margin: 0 0 10px 0;
+      font-size: 16px;
+    }
+    .ctaBox p{
+      margin: 0 0 12px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .btnRow{
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn{
+      display: inline-block;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      text-decoration: none;
+    }
+    .btnPrimary{
+      background: linear-gradient(180deg, var(--btn), var(--btn2));
+      color: #07140b;
+      border-color: rgba(0,0,0,0.18);
+    }
+    .btn:hover{ text-decoration: none; opacity: 0.95; }
+
+    section{ padding: 22px 0; }
+    .grid2{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .card{
+      background: rgba(16,27,51,0.62);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: 0 14px 28px rgba(0,0,0,0.28);
+    }
+    .card h2{
+      margin: 0 0 10px 0;
+      font-size: 22px;
+    }
+    .card h3{
+      margin: 0 0 10px 0;
+      font-size: 18px;
+    }
+    .muted{ color: var(--muted); }
+
+    .serviceTiles{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .tile{
+      border-radius: 16px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      background: rgba(0,0,0,0.12);
+    }
+    .tile h4{
+      margin: 0 0 8px 0;
+      font-size: 15px;
+    }
+    .tile p{
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .serviceSection{
+      margin-top: 14px;
+    }
+    .serviceHead{
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .serviceHead h2{
+      margin: 0;
+      font-size: 24px;
+    }
+    .serviceTag{
+      font-size: 12px;
+      color: rgba(234,240,255,0.90);
+      border: 1px solid var(--line);
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+    }
+    .divider{
+      height: 1px;
+      background: var(--line);
+      margin: 16px 0;
+    }
+
+    .whyList{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .whyItem{
+      border: 1px solid var(--line);
+      background: rgba(0,0,0,0.12);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    .whyItem b{ display: block; margin-bottom: 6px; }
+
+    .locGrid{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 10px;
+    }
+    .loc{
+      border: 1px solid var(--line);
+      background: rgba(0,0,0,0.12);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .loc h4{ margin: 0 0 8px 0; }
+    .mapFrame{
+      width: 100%;
+      border: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      min-height: 420px;
+    }
+
+    .ctaFinal{
+      background: linear-gradient(120deg, rgba(34,197,94,0.18), rgba(125,211,252,0.14), rgba(167,139,250,0.16));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .ctaFinal h2{ margin: 0 0 10px 0; }
+    .ctaFinal p{ margin: 0 0 14px 0; color: rgba(234,240,255,0.90); }
+
+    footer{
+      padding: 22px 0 36px 0;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px solid var(--line);
+      margin-top: 10px;
+    }
+
+    @media (max-width: 860px){
+      .heroInner{ grid-template-columns: 1fr; }
+      .grid2{ grid-template-columns: 1fr; }
+      .serviceTiles{ grid-template-columns: 1fr; }
+      .whyList{ grid-template-columns: 1fr; }
+      .locGrid{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>Puget Sound Glass &amp; Shower Door</span>
+      </div>
+      <nav class="navlinks">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#locations">Locations</a>
+        <a href="#map">Map</a>
+        <a href="#contact">CTA</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1) Hero Section -->
+  <div class="wrap hero">
+    <div class="heroCard">
+      <div class="heroInner">
+        <div>
+          <span class="kicker">Mobile glass service for homes, businesses, and vehicles</span>
+          <h1>Fast, clean, reliable glass work done right the first time</h1>
+          <p class="sub">
+            When glass breaks or a project needs a perfect finish, you want skilled hands, clear communication, and results that look great for years.
+            We help customers across the South Puget Sound area with residential glass, shower doors, storefront and commercial glass, and auto glass solutions.
+          </p>
+          <div class="heroBadges">
+            <span class="badge">On site service</span>
+            <span class="badge">Clear estimates</span>
+            <span class="badge">Careful installation</span>
+            <span class="badge">Quality materials</span>
+          </div>
+        </div>
+
+        <div class="ctaBox">
+          <h3>Request a quote today</h3>
+          <p>
+            Tell us what you need and we will guide you to the right glass option, the right fit, and a clean install that lasts.
+          </p>
+          <div class="btnRow">
+            <a class="btn btnPrimary" href="https://psglassandshowerdoor.com/contact-us/">Contact Us</a>
+            <a class="btn" href="#services">View Services</a>
+          </div>
+          <div class="divider"></div>
+          <p class="muted" style="margin:0; font-size:13px;">
+            Serving homes, shops, offices, and vehicles with a focus on safety, fit, and finish.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <!-- 2) About Website -->
+    <section id="about">
+      <div class="grid2">
+        <div class="card">
+          <h2>About Our Website</h2>
+          <p class="muted">
+            This site is built to make it easy to choose the right glass service without confusion. You can learn what each service includes, what to expect during the visit,
+            and how to move from quote to install with fewer delays. If you want a quick overview of everything we do, start here:
+            <a href="https://psglassandshowerdoor.com/">Puget Sound Glass &amp; Shower Door</a>.
+          </p>
+          <p class="muted">
+            We keep the information simple, practical, and focused on real project needs. Whether you are replacing a cracked window, planning a new shower enclosure,
+            upgrading a storefront, or repairing a windshield, you will find clear service pages and a direct path to request help.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>What You Can Expect</h2>
+          <p class="muted">
+            Glass work is not just about cutting and placing material. It is about measuring correctly, choosing the right thickness and hardware,
+            protecting surrounding surfaces, and leaving the space clean. Our process is designed to reduce call backs and keep the final result looking sharp.
+          </p>
+          <div class="serviceTiles">
+            <div class="tile">
+              <h4>Accurate measuring</h4>
+              <p>We verify openings, clearances, and hardware fit so the final install sits straight and seals properly.</p>
+            </div>
+            <div class="tile">
+              <h4>Clean installation</h4>
+              <p>We protect floors and counters, keep dust controlled, and leave the area looking the way it should.</p>
+            </div>
+            <div class="tile">
+              <h4>Material guidance</h4>
+              <p>Tempered safety glass, laminated glass, insulated units, mirrors, and hardware options are explained in plain language.</p>
+            </div>
+            <div class="tile">
+              <h4>Reliable scheduling</h4>
+              <p>We focus on clear communication so you know what is happening and when the job will be completed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) About Services -->
+    <section id="services">
+      <div class="card">
+        <h2>About Our Services</h2>
+        <p class="muted">
+          We provide mobile glass solutions for homes, businesses, and vehicles. That means you get professional results without the hassle of hauling materials around or
+          guessing which glass type is best. The goal is always the same: strong glass, correct fit, clean edges, safe handling, and a finish that looks intentional.
+        </p>
+
+        <!-- 5) Briefly explain all services -->
+        <div class="divider"></div>
+        <h3>Quick Service Overview</h3>
+        <div class="serviceTiles">
+          <div class="tile">
+            <h4>Residential Glass</h4>
+            <p>Window repair and replacement, screens, mirrors, and custom glass for everyday home needs with a clean, safe finish.</p>
+          </div>
+          <div class="tile">
+            <h4>Glass Shower Doors</h4>
+            <p>Custom shower doors and enclosures designed for comfort, water control, and a modern look that fits your bathroom layout.</p>
+          </div>
+          <div class="tile">
+            <h4>Commercial Glass</h4>
+            <p>Storefront and office glass solutions built for durability, safety, and curb appeal, from entry doors to interior partitions.</p>
+          </div>
+          <div class="tile">
+            <h4>Auto Glass</h4>
+            <p>Windshield repair and replacement that restores visibility and safety, with careful installation to help prevent leaks and wind noise.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4) Main Service Sections -->
+      <div class="serviceSection card" style="margin-top:18px;">
+        <div class="serviceHead">
+          <h2><a href="https://psglassandshowerdoor.com/residential-glass/">Residential Glass</a></h2>
+          <span class="serviceTag">Home windows, mirrors, screens, and custom glass</span>
+        </div>
+
+        <p class="muted">
+          Residential glass problems usually start small, then become a bigger headache. A cracked pane can spread. A foggy insulated unit can make a room feel dim.
+          A drafty window can raise comfort issues in the cold months. We handle residential glass projects with a focus on correct measurement, strong sealing, and a clean finish
+          so the repair does not look like a patch. We help homeowners choose the right option based on the opening, the location of the window, and how the space is used each day.
+          That includes safety choices for higher risk areas like doors, bathrooms, and lower level windows where impact is more likely.
+        </p>
+
+        <p class="muted">
+          Many homeowners ask about the difference between a quick pane swap and a full glass unit replacement. If the frame is solid and the problem is only the glass,
+          replacing the glass unit can be a smart move that keeps costs controlled. If the issue comes from warped frames, damaged stops, or long term moisture problems,
+          we talk through the best next step so you are not spending money twice. We also help with screens that do not sit correctly, sliding panels that rattle, and glass features
+          that improve daily living, like mirrors and custom cut pieces for furniture tops and shelving.
+        </p>
+
+        <p class="muted">
+          Our <a href="https://psglassandshowerdoor.com/residential-glass/">residential</a> approach is designed to reduce future issues. We confirm the opening size and the glass thickness, then install with attention to alignment and sealing.
+          That helps prevent uneven pressure on the glass, which can cause stress cracks. We also keep safety in mind around pets and kids by recommending tempered safety glass
+          where it makes sense, and by making sure sharp edges are handled correctly during removal and cleanup. The result should be straightforward: your home looks better,
+          the glass performs correctly, and you feel confident that the repair is done properly.
+        </p>
+
+        <p class="muted">
+          If you are planning upgrades, we can also support projects like replacing old glass with clearer, more efficient options, adding glass shelves, or updating mirrors.
+          These small changes often make a room feel larger and brighter. We will explain what is realistic, what is cost effective, and what will look best with your existing finishes.
+          You do not need to guess or shop blindly. You just need a team that measures, installs, and finishes with care so the final result fits the home naturally.
+        </p>
+      </div>
+
+      <div class="serviceSection card" style="margin-top:18px;">
+        <div class="serviceHead">
+          <h2><a href="https://psglassandshowerdoor.com/glass-shower-doors/">Glass Shower Doors</a></h2>
+          <span class="serviceTag">Custom shower doors and enclosures</span>
+        </div>
+
+        <p class="muted">
+          A shower door is one of the first things people notice in a bathroom, but it also has a job to do every day. It must control water, open smoothly,
+          and feel solid every time it is used. We design and install glass shower doors that fit your space, your layout, and your comfort preferences.
+          That includes options like sliding doors, hinged doors, and fixed panels depending on the size of the bathroom and the location of fixtures.
+          The biggest mistake homeowners face is choosing a door style that looks great online but does not work in their room. We help you avoid that by measuring accurately,
+          checking clearances, and recommending a design that performs well long term.
+        </p>
+
+        <p class="muted">
+          <a href="https://psglassandshowerdoor.com/glass-shower-doors/">Glass type</a> and hardware matter more than most people expect. Tempered safety glass is the standard for shower door use, and we help you select thickness based on the span,
+          stability needs, and the style of hardware. Hardware alignment impacts how the door feels. If hinges are not set correctly, doors can sag or scrape.
+          If seals are not matched to the layout, water can escape. We focus on the details that keep the shower clean and the floor dry, including placement of sweeps and seals,
+          and correct anchoring of clips or channels where needed.
+        </p>
+
+        <p class="muted">
+          We also pay attention to the overall look. Clear glass can keep a bathroom open and bright. Frosted or patterned glass can add privacy while still looking modern.
+          We help match hardware finishes to existing fixtures so the space looks intentional, not mismatched. If your shower is part of a remodel, we can coordinate timing so glass work
+          lands at the right stage after tile and waterproofing are complete. That helps avoid delays and prevents installs that are rushed before the space is ready.
+        </p>
+
+        <p class="muted">
+          A well installed shower door feels premium. It opens quietly, stays aligned, and is easy to maintain. We will explain simple care tips to help prevent water spots and reduce buildup.
+          Most importantly, we make sure the installation is safe and solid. Glass is strong, but only when it is installed correctly with proper support and clean edges.
+          If you want a shower that feels like a finished centerpiece instead of a temporary fix, custom glass work is a smart upgrade that pays off every time you step in.
+        </p>
+      </div>
+
+      <div class="serviceSection card" style="margin-top:18px;">
+        <div class="serviceHead">
+          <h2><a href="https://psglassandshowerdoor.com/commercial-glass/">Commercial Glass</a></h2>
+          <span class="serviceTag">Storefront, doors, office glass, and durable solutions</span>
+        </div>
+
+        <p class="muted">
+          Commercial glass has two jobs at the same time: it needs to look sharp for customers, and it needs to hold up under daily use.
+          Entry doors are opened hundreds of times, storefronts face weather and impact risk, and interior glass often supports privacy or noise control.
+          We provide commercial glass service that focuses on durability, safety, and clean presentation so your business looks professional and stays protected.
+          Whether you need a repair after damage or you are planning an upgrade, we help you select glass types and hardware that fit the building and the way your space operates.
+        </p>
+
+        <p class="muted">
+          Storefront glass issues can turn into bigger problems fast. A small crack can become a safety concern. A door that does not close correctly can affect security and climate control.
+          We approach commercial jobs with practical planning: confirm measurements, check frame condition, confirm hardware alignment, and install with attention to sealing and finish work.
+          For many businesses, minimizing downtime is a priority. We focus on clear scheduling and efficient work on site so you can keep operations moving while the repair is handled.
+        </p>
+
+        <p class="muted">
+          Commercial spaces also use glass for modern layout needs. Interior partitions, office panels, and display glass can improve the customer experience and make the space feel open.
+          The key is selecting the right thickness and safety level, and making sure edges and mounting points are correct. We help with options that support privacy, visibility, and strength.
+          If your building needs code focused solutions, we can discuss safety glazing needs and practical approaches that support compliance. We do not overcomplicate the process.
+          We explain the options clearly so you can make a decision with confidence.
+        </p>
+
+        <p class="muted">
+          The finish matters in a commercial environment. Clean lines, consistent sealing, and solid door function help customers trust what they see.
+          A storefront that looks maintained signals professionalism before a customer even walks in. We aim for work that looks intentional, not patched.
+          If you want a team that treats your business like it matters, and who understands that glass is both a safety feature and a brand impression,
+          commercial glass service is where careful details make the biggest difference.
+        </p>
+      </div>
+
+      <div class="serviceSection card" style="margin-top:18px;">
+        <div class="serviceHead">
+          <h2><a href="https://psglassandshowerdoor.com/auto-glass/">Auto Glass</a></h2>
+          <span class="serviceTag">Windshield repair and replacement done with care</span>
+        </div>
+
+        <p class="muted">
+          Auto glass is not just a window. It supports visibility, driver safety, and vehicle structure. A chip in the windshield can spread quickly from temperature changes,
+          road vibration, and pressure. When that happens, the safest path is professional repair or replacement so the glass is stable and the view is clear.
+          We provide auto glass service designed to feel simple for the customer. You explain the issue, we confirm what is needed, and we complete the job with careful prep and installation.
+          The goal is to restore safety and comfort without adding stress to your schedule.
+        </p>
+
+        <p class="muted">
+          Quality auto glass work depends on the details. The correct glass match matters, and so does how it is installed. Proper cleaning, correct adhesive use, and correct set time
+          help prevent leaks, wind noise, and shifting. We take the time to prepare the surface and ensure the seal is consistent. We also focus on alignment so the windshield sits correctly
+          with trim and sensors where applicable. Even small placement issues can lead to long term problems, so the process should never be rushed.
+        </p>
+
+        <p class="muted">
+          Customers often ask when a repair is possible versus a replacement. In many cases, small chips can be repaired if they are not in the driver view and if the damage is limited.
+          If the crack is spreading, or if it reaches an edge, replacement is usually the safer option. We will explain it clearly and recommend what protects you best.
+          We also keep the vehicle clean and treat the interior with respect during service. That matters when you need auto glass help quickly and you still want the job done right.
+        </p>
+
+        <p class="muted">
+          After the work is complete, you should feel confident on the road again. Clear visibility reduces fatigue and improves reaction time.
+          A solid seal helps keep the cabin quieter and drier. If you have been dealing with a crack that keeps catching your eye or a windshield that leaks during rain,
+          fixing it is one of the most practical upgrades you can do for daily driving. When auto glass is handled correctly, the vehicle feels right again.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6) Why We Best -->
+    <section id="why">
+      <div class="card">
+        <h2>Why We Are the Right Choice</h2>
+        <p class="muted">
+          Glass work is detail work. The difference between an average result and a great result usually comes down to measuring, alignment, sealing, and cleanup.
+          We focus on the parts that protect your home, your business, and your vehicle long after the installation day.
+        </p>
+
+        <div class="whyList">
+          <div class="whyItem">
+            <b>We measure with care</b>
+            <span class="muted">Accurate measuring helps prevent rattles, leaks, and fit issues that show up later.</span>
+          </div>
+          <div class="whyItem">
+            <b>We explain options clearly</b>
+            <span class="muted">You get practical guidance on glass type, thickness, and hardware without confusion.</span>
+          </div>
+          <div class="whyItem">
+            <b>We protect your space</b>
+            <span class="muted">Floors, counters, and work areas are treated carefully so the job stays clean.</span>
+          </div>
+          <div class="whyItem">
+            <b>We focus on safety</b>
+            <span class="muted">Safe handling and correct glass choice helps reduce risk in high impact areas.</span>
+          </div>
+          <div class="whyItem">
+            <b>We respect your time</b>
+            <span class="muted">Clear scheduling and efficient on site work helps minimize disruption.</span>
+          </div>
+          <div class="whyItem">
+            <b>We aim for long term results</b>
+            <span class="muted">Sealing, alignment, and finish details are done to help the job last.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) Locations -->
+    <section id="locations">
+      <div class="card">
+        <h2>Our Locations</h2>
+        <p class="muted">
+          We serve customers across the South Puget Sound area. If you are near one of these communities, you can expect the same focus on clean work,
+          correct fit, and clear communication from start to finish.
+        </p>
+
+        <div class="locGrid">
+          <div class="loc">
+            <h4>Puyallup, WA</h4>
+            <p class="muted">Residential glass repairs, shower door projects, and commercial needs handled with careful measuring and clean installs.</p>
+          </div>
+          <div class="loc">
+            <h4>Kent, WA</h4>
+            <p class="muted">Reliable glass service for homes and businesses, including storefront issues and interior glass upgrades.</p>
+          </div>
+          <div class="loc">
+            <h4>Bonney Lake, WA</h4>
+            <p class="muted">Custom shower doors and residential glass solutions that improve comfort, light control, and everyday safety.</p>
+          </div>
+          <div class="loc">
+            <h4>Auburn, WA</h4>
+            <p class="muted">Auto glass and commercial glass support with a practical approach focused on strong sealing and a clean finish.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8) Map -->
+    <section id="map">
+      <div class="card">
+        <h2>Find Us on the Map</h2>
+        <p class="muted">Use the map below to view the service area and get quick directions.</p>
+
+        <div style="margin-top:12px;">
+          <iframe class="mapFrame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d613186.7866763002!2d-122.17252355!3d47.231843!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8d018950da6ed893%3A0x8335547dc7aedc4!2sPuget%20Sound%20Glass%20%26%20Shower%20Door!5e1!3m2!1sen!2s!4v1766490019302!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9) CTA + Copyright -->
+    <section id="contact">
+      <div class="ctaFinal">
+        <h2>Ready to Get Your Glass Project Handled?</h2>
+        <p>
+          If you need residential glass, a custom shower door, commercial glass service, or auto glass help, reach out today.
+          We will listen first, ask the right questions, then recommend the safest and best fit option for your project.
+        </p>
+        <div class="btnRow">
+          <a class="btn btnPrimary" href="https://psglassandshowerdoor.com/contact-us/">Get a Quote</a>
+          <a class="btn" href="https://psglassandshowerdoor.com/gallery/">View Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+        <div>Copyright 2026 All right reserved</div>
+        <div class="muted">Puget Sound Glass &amp; Shower Door</div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
